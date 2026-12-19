@@ -1,48 +1,26 @@
 # Owen Lee
 
-**Senior Technical Consultant | Full-Stack Developer | Transitioning to AI Engineer | Vancouver, Canada**
+**Software Engineer · Backend systems & AI developer tooling · Vancouver, Canada**
 
----
+I build backend integrations and data platforms for major enterprise retail and supply-chain clients, owning delivery from requirements through production.
 
-### About
+Lately I focus on **AI developer tooling**: MCP servers and agent workflows that let AI work safely with real enterprise data.
 
-Full-stack software engineer with 5+ years of experience across financial technology, enterprise consulting, and cloud-native supply chain platforms. I build and lead scalable system integrations for major enterprise clients — including Walgreens Boots Alliance and Canadian Tire Corporation — managing end-to-end technical delivery from requirements through production. I also architect AI-augmented development workflows, engineering custom MCP servers and automation pipelines that connect to 10+ enterprise data sources for real-time investigation and analysis.
+[![Portfolio](https://img.shields.io/badge/Portfolio-website-24292f?style=flat)](https://personal-portfolio-woad-beta-69.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-owen--lth-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/owen-lth/)
+![AWS Certified Solutions Architect - Associate](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat&logo=amazonwebservices&logoColor=white)
 
-### Tech Stack
+### Selected work
 
-<table>
-  <tr>
-    <td><b>Backend</b></td>
-    <td>Java, Spring Boot, Python, TypeScript, Node.js, Groovy</td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>React, Angular, Vue.js</td>
-  </tr>
-  <tr>
-    <td><b>Data</b></td>
-    <td>PostgreSQL, Redis, Elasticsearch, MongoDB</td>
-  </tr>
-  <tr>
-    <td><b>Cloud & DevOps</b></td>
-    <td>AWS, Kubernetes, Docker, Azure</td>
-  </tr>
-</table>
+- **[dblens-mcp](https://github.com/OwenLeee/dblens-mcp)**: read-only MCP server for PostgreSQL & MongoDB, giving AI agents safe database access.
+- **High-throughput integration**: custom SFTP pipeline, **125× faster**, processing 150k records/hour.
+- **Large-scale migration**: led a **1M+ record** data migration end-to-end for a major retailer.
+- **AI engineering workflows**: MCP servers and agents connected to **10+ enterprise data sources** for real-time investigation.
 
-<br/>
+### Stack
 
-<img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS Certified Solutions Architect - Associate" />
-
-### Highlights
-
-- Delivered **125x performance improvement** through a custom SFTP solution processing 150k records/hour
-- Led **1M+ record data migration** end-to-end for a major retail client
-- Built custom MCP servers, skills, commands, and agents to automate day-to-day engineering workflows
-- Managed independent technical delivery for **4 enterprise clients** across integrations, migrations, and production support
-- Trained **7+ team members** and led cross-timezone debugging sessions to build team independence
-
----
-
-<a href="https://www.linkedin.com/in/owen-lth/">
-  <img src="https://img.shields.io/badge/LinkedIn-owen--lth-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+**Backend:** Java · Spring Boot · Python · TypeScript · Node.js  
+**AI:** LLM APIs · MCP servers · Agent workflows  
+**Frontend:** React · Angular · Vue  
+**Data:** PostgreSQL · Redis · Elasticsearch · MongoDB  
+**Cloud:** AWS · Kubernetes · Docker · Azure
