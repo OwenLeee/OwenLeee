@@ -2,7 +2,7 @@
 
 **Software Engineer · Backend systems & AI developer tooling · Vancouver, Canada**
 
-I build backend integrations and data platforms for enterprise retail and supply-chain clients, including Walgreens Boots Alliance and Canadian Tire, owning delivery from requirements through production.
+I build backend integrations and data platforms for major enterprise retail and supply-chain clients, owning delivery from requirements through production.
 
 Lately I focus on **AI developer tooling**: MCP servers and agent workflows that let AI work safely with real enterprise data.
 
